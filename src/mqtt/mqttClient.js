@@ -18,7 +18,7 @@ client.on("connect",()=>{
 
 
     client.subscribe(
-        "senai/seccionadora/telemetria"
+        "senai/seccionadora/telemetria3"
     );
 
 
